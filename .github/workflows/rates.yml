@@ -1,0 +1,36 @@
+name: Exchange rates
+
+# Refreshes docs/rates.json once a day, so the website and the app can show prices in local currencies.
+on:
+  schedule:
+    - cron: "17 3 * * *"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  update:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Fetch rates (1 PKR in other currencies)
+        run: |
+          curl -sf https://open.er-api.com/v6/latest/PKR -o /tmp/r.json
+          python3 - <<'PY'
+          import json
+          d = json.load(open("/tmp/r.json"))
+          assert d.get("result") == "success"
+          old = json.load(open("docs/rates.json"))
+          keep = sorted(old["rates"].keys())
+          out = {"base": "PKR", "updated": d.get("time_last_update_utc", ""), "source": "https://www.exchangerate-api.com",
+                 "rates": {k: d["rates"][k] for k in keep if k in d["rates"]}}
+          json.dump(out, open("docs/rates.json", "w"), indent=2)
+          open("docs/rates.json", "a").write("\n")
+          PY
+      - name: Commit if changed
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add docs/rates.json
+          git diff --cached --quiet || (git commit -m "Update exchange rates" && git push)

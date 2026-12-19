@@ -41,7 +41,10 @@
   "image": "https://syedaliasghar-512.github.io/crispclip/images/og-image.png",
   "description": "Prepares gameplay videos for TikTok: analyzes the clip, fixes frame timing, exports 1080p H.264 up to 60 fps, and keeps the quality after upload.",
   "author": { "@type": "Person", "name": "Syed Ali Asghar", "alternateName": "FastAli" },
-  "offers": { "@type": "Offer", "price": "0", "priceCurrency": "USD" }
+  "offers": [
+    { "@type": "Offer", "name": "Monthly", "price": "1000", "priceCurrency": "PKR" },
+    { "@type": "Offer", "name": "Lifetime", "price": "10000", "priceCurrency": "PKR" }
+  ]
 }
 </script>
 <style>
@@ -180,6 +183,22 @@
   footer p { margin: 6px 0; }
   footer .credit { color: var(--text); font-weight: 600; }
 
+
+  .plans { display: grid; gap: 16px; }
+  @media (min-width: 820px) { .plans { grid-template-columns: repeat(3, 1fr); } }
+  .plan { background: var(--panel); border: 1px solid var(--line); border-radius: var(--radius); padding: 22px; display: flex; flex-direction: column; gap: 8px; }
+  .plan.featured { border-color: var(--accent); }
+  .plan h3 { margin: 0; font-size: 16px; color: var(--muted); font-weight: 600; }
+  .plan .price { font-size: 34px; font-weight: 700; letter-spacing: -0.02em; line-height: 1.1; }
+  .plan .price small { font-size: 15px; color: var(--muted); font-weight: 500; letter-spacing: 0; }
+  .plan .local { color: var(--faint); font-size: 14px; min-height: 20px; }
+  .plan ul { margin: 6px 0 0; padding-left: 18px; color: var(--muted); font-size: 15px; display: grid; gap: 4px; }
+  .buy-steps { counter-reset: s; list-style: none; padding: 0; margin: 24px 0 0; display: grid; gap: 12px; }
+  @media (min-width: 900px) { .buy-steps { grid-template-columns: repeat(4, 1fr); } }
+  .buy-steps li { background: var(--panel); border: 1px solid var(--line); border-radius: var(--radius); padding: 16px; color: var(--muted); font-size: 15px; }
+  .buy-steps li b { display: block; color: var(--text); margin-bottom: 4px; }
+  .buy-steps li::before { counter-increment: s; content: counter(s); display: inline-grid; place-items: center; width: 22px; height: 22px; border-radius: 50%; border: 1px solid var(--line); color: var(--muted); font-size: 12px; font-weight: 700; margin-bottom: 8px; }
+
   /* Gentle reveal on scroll; skipped for people who prefer less motion */
   .reveal { opacity: 0; transform: translateY(14px); transition: opacity .6s ease, transform .6s ease; }
   .reveal.in { opacity: 1; transform: none; }
@@ -201,6 +220,7 @@
   <nav class="links" aria-label="Main">
     <a href="#how">How it works</a>
     <a href="#checks">What it checks</a>
+    <a href="#pricing">Pricing</a>
     <a href="#faq">FAQ</a>
     <a class="pill" href="#download">Download</a>
   </nav>
@@ -217,7 +237,7 @@
     </a>
     <a class="btn ghost" href="#how">See how it works</a>
   </div>
-  <p class="fine" id="other-platforms">Version 1.0.0 · Windows 10/11 and macOS 11 or later · <a href="#download">All downloads</a></p>
+  <p class="fine" id="other-platforms">3 free exports · Windows 10/11 and macOS 11 or later · <a href="#pricing">Pricing</a> · <a href="#download">All downloads</a></p>
 </div>
 
 <figure class="window reveal" style="margin-bottom:0">
@@ -290,6 +310,38 @@
   </div>
 </section>
 
+<section id="pricing">
+  <h2>Pricing</h2>
+  <p class="sub">Try it free, then pick a plan. Prices are in Pakistani rupees; visitors from other countries also see an estimate in their currency.</p>
+  <div class="plans">
+    <div class="plan reveal">
+      <h3>Free trial</h3>
+      <div class="price">3 <small>exports</small></div>
+      <div class="local">No payment, no sign-up</div>
+      <ul><li>Full quality, every feature</li><li>Then a license is needed</li></ul>
+    </div>
+    <div class="plan featured reveal">
+      <h3>Monthly</h3>
+      <div class="price" data-pkr="1000">Rs 1,000 <small>per month</small></div>
+      <div class="local" data-local="1000"></div>
+      <ul><li>Unlimited exports for 30 days</li><li>Works offline</li><li>Renew any time; days left carry over</li></ul>
+    </div>
+    <div class="plan reveal">
+      <h3>Lifetime</h3>
+      <div class="price" data-pkr="10000">Rs 10,000 <small>one time</small></div>
+      <div class="local" data-local="10000"></div>
+      <ul><li>Unlimited exports, forever</li><li>Works offline</li><li>Free updates</li></ul>
+    </div>
+  </div>
+  <ol class="buy-steps">
+    <li><b>Download and try</b>Install CrispClip and use your 3 free exports.</li>
+    <li><b>Open Buy License</b>In the app, choose Monthly or Lifetime. The payment details are shown there.</li>
+    <li><b>Pay by bank transfer</b>NayaPay, Raast, any banking app, or an international transfer in PKR.</li>
+    <li><b>Get your key</b>Send the order from the app. Your key arrives by email and activates CrispClip, even offline.</li>
+  </ol>
+  <p class="fine">Each license works on one computer. Currency estimates use rates from <a href="https://www.exchangerate-api.com">ExchangeRate-API</a>; you pay the PKR amount.</p>
+</section>
+
 <section id="download">
   <h2>Download</h2>
   <p class="sub">Pick your computer. The download for the computer you're on is highlighted.</p>
@@ -332,6 +384,8 @@
   <div class="faq">
     <details><summary>Why does my TikTok video lose quality?</summary><p>TikTok re-compresses every upload. Fast gameplay suffers most: fine detail smears and motion looks choppy. CrispClip prepares a clean, steady 1080p file and applies an HD upload patch so TikTok plays the file you uploaded.</p></details>
     <details><summary>How should I upload the file?</summary><p>From a computer, in TikTok Studio in your web browser. Upload the file exactly as CrispClip saved it: don't re-save it in another editor, and don't add TikTok sounds, trims or filters. The phone app compresses videos again before upload.</p></details>
+    <details><summary>How much does it cost?</summary><p>3 exports are free. After that, Monthly is Rs 1,000 for 30 days and Lifetime is Rs 10,000 once. You pay by bank transfer and your key arrives by email. Keys work offline, on one computer.</p></details>
+    <details><summary>Can I use my license on another computer?</summary><p>Each key is made for one computer's Machine ID. For a new computer, contact us with the new Machine ID (shown in Buy License) and we'll help.</p></details>
     <details><summary>Does it work for 30 fps videos?</summary><p>Yes. 30 fps videos are exported at 30 fps and 12 Mbps. CrispClip only exports 60 fps when the recording really has about 60 frames per second.</p></details>
     <details><summary>Why does Windows or macOS warn me when I open it?</summary><p>The apps aren't signed with paid Apple or Microsoft developer certificates yet, so the system asks you to confirm. The steps above show how to open it.</p></details>
     <details><summary>Is the HD upload patch allowed by TikTok?</summary><p>The patch changes the file so TikTok skips its own compression. TikTok's terms may not allow this, and TikTok can change how uploads work at any time, so the result can change too. Use it at your own risk.</p></details>
@@ -382,6 +436,28 @@
       primary.href = link.href;
       document.getElementById("primary-label").textContent = label;
     }
+  })();
+
+  // Show plan prices in the visitor's currency (estimate; payment is in PKR).
+  (function () {
+    var EURO = "AT BE CY DE EE ES FI FR GR HR IE IT LT LU LV MT NL PT SI SK".split(" ");
+    var MAP = { US: "USD", GB: "GBP", AE: "AED", SA: "SAR", QA: "QAR", KW: "KWD", OM: "OMR", BH: "BHD", CA: "CAD",
+      AU: "AUD", IN: "INR", BD: "BDT", MY: "MYR", SG: "SGD", TR: "TRY", JP: "JPY", CN: "CNY", NZ: "NZD", CH: "CHF",
+      SE: "SEK", NO: "NOK", DK: "DKK", ZA: "ZAR", EG: "EGP", NG: "NGN", KE: "KES", ID: "IDR", PH: "PHP", TH: "THB",
+      HK: "HKD", KR: "KRW", LK: "LKR", NP: "NPR", AF: "AFN", IQ: "IQD", JO: "JOD", BR: "BRL", MX: "MXN", RU: "RUB",
+      PL: "PLN", PK: "PKR" };
+    var locale = (navigator.languages && navigator.languages[0]) || navigator.language || "en-US";
+    var region = (locale.split("-")[1] || "").toUpperCase();
+    var currency = EURO.indexOf(region) >= 0 ? "EUR" : (MAP[region] || "USD");
+    if (currency === "PKR") return;
+    fetch("rates.json", { cache: "no-cache" }).then(function (r) { return r.json(); }).then(function (d) {
+      var rate = d.rates && d.rates[currency];
+      if (!rate) return;
+      var fmt = new Intl.NumberFormat(locale, { style: "currency", currency: currency, maximumFractionDigits: 2 });
+      document.querySelectorAll("[data-local]").forEach(function (el) {
+        el.textContent = "≈ " + fmt.format(Number(el.getAttribute("data-local")) * rate);
+      });
+    }).catch(function () {});
   })();
 
   // Reveal sections as they scroll into view.
