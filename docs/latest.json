@@ -1,24 +1,24 @@
 {
-  "version": "1.1.3",
-  "published": "2026-12-19T19:56:37Z",
+  "version": "1.1.4",
+  "published": "2026-12-19T20:40:09Z",
   "required": false,
-  "notes": "**CrispClip By FastAli 1.1.3** \u00b7 Software developed by Syed Ali Asghar\n\n## What's new in 1.1.3\n- **Fixed on Mac:** sending an order and checking for updates no longer fail with \"couldn't reach the server\".\n- **Updates from the website:** faster, more reliable update checks.\n- **Always up to date:** CrispClip checks for updates every time it opens, and some updates can be marked as required.\n\n**Mac users on 1.1.2 or older:** download 1.1.3 once from the website. After that, updates arrive in the app.\n\n## In 1.1.2\n- **DLSS 5 Look for everyone:** the button now shows on every computer, and works on Windows PCs with an NVIDIA RTX 30-series or newer card. Other computers see why it's unavailable.\n- **What's New window** after each update (also in About \u2192 What's New).\n\n## In 1.1.1\n- **DLSS check:** CrispClip shows your graphics card and whether it supports NVIDIA DLSS 5.\n- **DLSS 5 look on Windows:** on PCs with an NVIDIA RTX card, \"DLSS 5 Look in Veyra\u2026\" opens your clip in Veyra, a free third-party app. When Veyra finishes exporting, CrispClip loads the result automatically for your TikTok export.\n\n## In 1.1.0\n- **Licenses:** 3 free exports, then Monthly (Rs 1,000) or Lifetime (Rs 10,000). Pay by bank transfer right from the app; your key arrives by email and works offline.\n- **Automatic activation:** after you order, CrispClip picks up your key by itself the next time it opens.\n- Clearer FFmpeg version in the status bar, and small fixes.\n\nExport gameplay for TikTok in full quality: 1080p, up to 60 fps, without the quality drop after upload.\nWebsite: https://syedaliasghar-512.github.io/crispclip/\n\n## Downloads\n\n| Computer | File |\n|---|---|\n| Windows 10/11 (64-bit) | `CrispClip-Windows-Setup.exe` (or `CrispClip-Windows-Portable.zip`) |\n| Mac with Apple chip (M1 and newer) | `CrispClip-macOS-Apple-Silicon.dmg` |\n| Mac with Intel chip | `CrispClip-macOS-Intel.dmg` |\n\n## First launch\n\n- **Windows:** if \"Windows protected your PC\" appears, click **More info \u2192 Run anyway**.\n- **Mac:** drag the app to Applications. If macOS blocks the first launch, open\n  **System Settings \u2192 Privacy & Security** and click **Open Anyway**.\n\nNot affiliated with TikTok.",
-  "page_url": "https://github.com/SyedAliAsghar-512/crispclip/releases/tag/v1.1.3",
+  "notes": "**CrispClip By FastAli 1.1.4** \u00b7 Software developed by Syed Ali Asghar\n\n## What's new in 1.1.4\n- **Settings:** choose where exports are saved, check for updates, see your license, and more.\n- **Your license at a glance:** plan, days left, end date, activation date and key ID. Renew any time: each renewal adds 30 days on top of the days you have left. Monthly users can upgrade to Lifetime.\n- **Move your license to a new computer** from Settings > License. Your plan and end date stay the same.\n- **Top bar:** Check for Updates, your license, Settings and Choose Different Video are always one click away.\n- Free exports are now counted per computer online, so they need an internet connection. Licensed exports still work offline.\n\n## In 1.1.3\n- **Fixed on Mac:** sending an order and checking for updates no longer fail with \"couldn't reach the server\".\n- **Updates from the website:** faster, more reliable update checks.\n- **Always up to date:** CrispClip checks for updates every time it opens, and some updates can be marked as required.\n\n**Mac users on 1.1.2 or older:** download 1.1.3 once from the website. After that, updates arrive in the app.\n\n## In 1.1.2\n- **DLSS 5 Look for everyone:** the button now shows on every computer, and works on Windows PCs with an NVIDIA RTX 30-series or newer card. Other computers see why it's unavailable.\n- **What's New window** after each update (also in About \u2192 What's New).\n\n## In 1.1.1\n- **DLSS check:** CrispClip shows your graphics card and whether it supports NVIDIA DLSS 5.\n- **DLSS 5 look on Windows:** on PCs with an NVIDIA RTX card, \"DLSS 5 Look in Veyra\u2026\" opens your clip in Veyra, a free third-party app. When Veyra finishes exporting, CrispClip loads the result automatically for your TikTok export.\n\n## In 1.1.0\n- **Licenses:** 3 free exports, then Monthly (Rs 1,000) or Lifetime (Rs 10,000). Pay by bank transfer right from the app; your key arrives by email and works offline.\n- **Automatic activation:** after you order, CrispClip picks up your key by itself the next time it opens.\n- Clearer FFmpeg version in the status bar, and small fixes.\n\nExport gameplay for TikTok in full quality: 1080p, up to 60 fps, without the quality drop after upload.\nWebsite: https://syedaliasghar-512.github.io/crispclip/\n\n## Downloads\n\n| Computer | File |\n|---|---|\n| Windows 10/11 (64-bit) | `CrispClip-Windows-Setup.exe` (or `CrispClip-Windows-Portable.zip`) |\n| Mac with Apple chip (M1 and newer) | `CrispClip-macOS-Apple-Silicon.dmg` |\n| Mac with Intel chip | `CrispClip-macOS-Intel.dmg` |\n\n## First launch\n\n- **Windows:** if \"Windows protected your PC\" appears, click **More info \u2192 Run anyway**.\n- **Mac:** drag the app to Applications. If macOS blocks the first launch, open\n  **System Settings \u2192 Privacy & Security** and click **Open Anyway**.\n\nNot affiliated with TikTok.",
+  "page_url": "https://github.com/SyedAliAsghar-512/crispclip/releases/tag/v1.1.4",
   "assets": {
     "CrispClip-Windows-Setup.exe": {
-      "url": "https://github.com/SyedAliAsghar-512/crispclip/releases/download/v1.1.3/CrispClip-Windows-Setup.exe",
-      "size": 124351627,
-      "sha256": "999af20ef6e2442f609734091e16e75e4fac0089f382913d965e9a0a8da1aa25"
+      "url": "https://github.com/SyedAliAsghar-512/crispclip/releases/download/v1.1.4/CrispClip-Windows-Setup.exe",
+      "size": 124377447,
+      "sha256": "0e46df7aff627354ae94cf5c0329a24abfeb5388d47378cc484ea4f330b5c897"
     },
     "CrispClip-macOS-Apple-Silicon.dmg": {
-      "url": "https://github.com/SyedAliAsghar-512/crispclip/releases/download/v1.1.3/CrispClip-macOS-Apple-Silicon.dmg",
-      "size": 95144659,
-      "sha256": "242564792205f99b7f435351050c71a13499a11ea51d2c0da6be9f61183a54cc"
+      "url": "https://github.com/SyedAliAsghar-512/crispclip/releases/download/v1.1.4/CrispClip-macOS-Apple-Silicon.dmg",
+      "size": 95886331,
+      "sha256": "4ee7fc80644a2c59edb88c565b0ac8a4c9f1c933c54ee458a6fdc2d492afdbf5"
     },
     "CrispClip-macOS-Intel.dmg": {
-      "url": "https://github.com/SyedAliAsghar-512/crispclip/releases/download/v1.1.3/CrispClip-macOS-Intel.dmg",
-      "size": 111546581,
-      "sha256": "61266fe84f8876c560f8fab27e972a8070c81bd5114c90b5165151b0e03f38b0"
+      "url": "https://github.com/SyedAliAsghar-512/crispclip/releases/download/v1.1.4/CrispClip-macOS-Intel.dmg",
+      "size": 111320255,
+      "sha256": "622ecd2f044e5f8d36c07b345f08fa0aba54bb98f343533f46fe516b492e0f79"
     }
   }
 }
