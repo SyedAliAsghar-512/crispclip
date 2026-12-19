@@ -23,6 +23,6 @@ app to Applications; if macOS blocks it, open **System Settings → Privacy & Se
 Analyzes your clip, explains anything that lowers quality after upload, exports a steady 1080p H.264 video at up to
 60 fps, applies the HD upload patch, and verifies the result. CrispClip checks for updates once a day.
 
-This repository hosts the website (`docs/`) and the app downloads. The app's source code is private.
+This repository hosts the website (`docs/`) and the app downloads. Source code: [crispclip-by-fastali](https://github.com/SyedAliAsghar-512/crispclip-by-fastali).
 
 Not affiliated with TikTok. © 2026 Syed Ali Asghar.
