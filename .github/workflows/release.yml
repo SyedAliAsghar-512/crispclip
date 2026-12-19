@@ -11,6 +11,10 @@ on:
       source_ref:
         description: "Source branch or tag to build (leave empty to use the version)"
         required: false
+      required:
+        description: "Required update: users must install it before they can keep using CrispClip"
+        type: boolean
+        default: false
 
 permissions:
   contents: write
@@ -103,3 +107,22 @@ jobs:
             --repo "$GITHUB_REPOSITORY" \
             --title "CrispClip By FastAli ${{ inputs.version }}" \
             --notes-file src/packaging/RELEASE_NOTES.md
+
+      # The in-app updater reads this file from the website first (no GitHub API limit).
+      - uses: actions/checkout@v4
+        with:
+          path: site
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Publish latest.json on the website
+        run: |
+          python src/scripts/latest_json.py --version "${{ inputs.version }}" --release-dir release \
+            --repo "$GITHUB_REPOSITORY" --notes src/packaging/RELEASE_NOTES.md --out site/docs/latest.json \
+            ${{ inputs.required && '--required' || '' }}
+          cd site
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add docs/latest.json
+          git commit -m "Update latest.json for ${{ inputs.version }}"
+          for i in 1 2 3; do git pull --rebase origin main && git push origin HEAD:main && break; sleep 5; done
