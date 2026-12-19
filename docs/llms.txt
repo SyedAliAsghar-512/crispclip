@@ -1,0 +1,25 @@
+# CrispClip By FastAli
+
+> Desktop app for Mac and Windows that prepares gameplay videos for TikTok so they keep their quality after upload. Software developed by Syed Ali Asghar (FastAli).
+
+- Website: https://syedaliasghar-512.github.io/crispclip/
+- Downloads: https://github.com/SyedAliAsghar-512/crispclip/releases/latest
+- Platforms: Windows 10/11 (64-bit), macOS 11+ (Apple chip and Intel)
+- Version: 1.0.0
+
+## What it does
+1. Analyzes a video: resolution, frame rate and frame timing (stutter), bitrate, codec, HDR, sound, real detail.
+2. Explains anything that lowers quality after upload, with a tip to avoid it.
+3. Exports 1080p H.264 at up to 60 fps (20 Mbps, two-pass; 30 fps sources at 12 Mbps), AAC 192 kbps.
+4. Applies an HD upload patch so TikTok serves the uploaded file instead of re-compressing it.
+5. Verifies the result (frame count, picture untouched by the patch, patch present).
+Files are saved as output.mp4, output1.mp4, output2.mp4, and so on.
+
+## Downloads
+- Windows: https://github.com/SyedAliAsghar-512/crispclip/releases/latest/download/CrispClip-Windows-Setup.exe
+- Mac (Apple chip): https://github.com/SyedAliAsghar-512/crispclip/releases/latest/download/CrispClip-macOS-Apple-Silicon.dmg
+- Mac (Intel): https://github.com/SyedAliAsghar-512/crispclip/releases/latest/download/CrispClip-macOS-Intel.dmg
+
+## Notes
+- Upload the exported file from a computer in TikTok Studio, without re-saving it or adding TikTok sounds or filters.
+- Not affiliated with TikTok. The HD patch may not be allowed by TikTok's terms; use at your own risk.

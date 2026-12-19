@@ -1,0 +1,398 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>CrispClip By FastAli: gameplay exports that stay sharp on TikTok (Mac and Windows)</title>
+<meta name="description" content="CrispClip by FastAli prepares gameplay videos for TikTok: it checks your clip, fixes stutter, exports 1080p up to 60 fps and keeps the quality after upload. For Mac and Windows. Developed by Syed Ali Asghar.">
+<meta name="keywords" content="CrispClip, FastAli, Syed Ali Asghar, TikTok quality, TikTok 1080p 60fps, gameplay upload, PUBG TikTok quality, video export">
+<meta name="author" content="Syed Ali Asghar">
+<meta name="robots" content="index, follow">
+<link rel="canonical" href="https://syedaliasghar-512.github.io/crispclip/">
+<meta name="theme-color" content="#0e0e10">
+<link rel="icon" type="image/png" sizes="32x32" href="favicon.png">
+<link rel="icon" type="image/png" sizes="192x192" href="icon-192.png">
+<link rel="apple-touch-icon" href="apple-touch-icon.png">
+<link rel="alternate" type="text/markdown" title="CrispClip for AI assistants" href="llms.txt">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="CrispClip By FastAli">
+<meta property="og:url" content="https://syedaliasghar-512.github.io/crispclip/">
+<meta property="og:title" content="CrispClip By FastAli: gameplay exports that stay sharp on TikTok">
+<meta property="og:description" content="Checks your clip, fixes stutter, exports 1080p up to 60 fps, and keeps the quality after upload. Mac and Windows.">
+<meta property="og:image" content="https://syedaliasghar-512.github.io/crispclip/images/og-image.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="CrispClip app window showing a video analysis and Max Quality export settings.">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="CrispClip By FastAli">
+<meta name="twitter:description" content="Gameplay exports that stay sharp on TikTok. 1080p, up to 60 fps. Mac and Windows.">
+<meta name="twitter:image" content="https://syedaliasghar-512.github.io/crispclip/images/og-image.png">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "SoftwareApplication",
+  "name": "CrispClip By FastAli",
+  "alternateName": "CrispClip",
+  "applicationCategory": "MultimediaApplication",
+  "operatingSystem": "Windows 10, Windows 11, macOS 11 or later",
+  "softwareVersion": "1.0.0",
+  "url": "https://syedaliasghar-512.github.io/crispclip/",
+  "downloadUrl": "https://github.com/SyedAliAsghar-512/crispclip/releases/latest",
+  "image": "https://syedaliasghar-512.github.io/crispclip/images/og-image.png",
+  "description": "Prepares gameplay videos for TikTok: analyzes the clip, fixes frame timing, exports 1080p H.264 up to 60 fps, and keeps the quality after upload.",
+  "author": { "@type": "Person", "name": "Syed Ali Asghar", "alternateName": "FastAli" },
+  "offers": { "@type": "Offer", "price": "0", "priceCurrency": "USD" }
+}
+</script>
+<style>
+  :root {
+    color-scheme: dark;
+    --bg: #0e0e10;
+    --panel: #161619;
+    --panel-2: #1e1e22;
+    --line: #2a2a30;
+    --text: #ececee;
+    --muted: #9d9da6;
+    --faint: #6b6b74;
+    --accent: #3b82f6;
+    --accent-hover: #5592f8;
+    --green: #3fb950;
+    --amber: #d29922;
+    --sky: #58a6ff;
+    --radius: 12px;
+    --mono: ui-monospace, "SF Mono", Menlo, Consolas, monospace;
+  }
+  * { box-sizing: border-box; }
+  html { scroll-behavior: smooth; }
+  html, body { margin: 0; }
+  body {
+    background: var(--bg);
+    color: var(--text);
+    font: 16px/1.6 -apple-system, BlinkMacSystemFont, "SF Pro Text", "Segoe UI", Roboto, sans-serif;
+    -webkit-font-smoothing: antialiased;
+  }
+  a { color: var(--accent-hover); text-decoration: none; }
+  a:hover { text-decoration: underline; }
+  code { font-family: var(--mono); font-size: 0.9em; background: var(--panel-2); border: 1px solid var(--line); border-radius: 6px; padding: 1px 6px; }
+  kbd { font-family: var(--mono); font-size: 0.85em; background: var(--panel-2); border: 1px solid var(--line); border-bottom-width: 2px; border-radius: 6px; padding: 1px 6px; color: var(--text); }
+  .wrap { max-width: 1120px; margin: 0 auto; padding: 0 20px; }
+  :focus-visible { outline: 2px solid var(--accent-hover); outline-offset: 3px; border-radius: 6px; }
+
+  header.top { display: flex; align-items: center; justify-content: space-between; padding: 18px 0; gap: 12px; }
+  .brand { display: flex; align-items: center; gap: 10px; color: var(--text); font-weight: 600; letter-spacing: -0.01em; }
+  .brand:hover { text-decoration: none; }
+  .brand img { width: 30px; height: 30px; }
+  .brand small { color: var(--muted); font-weight: 500; font-size: 14px; }
+  nav.links { display: flex; gap: 18px; font-size: 14px; align-items: center; }
+  nav.links a { color: var(--muted); }
+  nav.links a:hover { color: var(--text); text-decoration: none; }
+  nav.links a.pill { color: var(--text); border: 1px solid var(--line); border-radius: 8px; padding: 7px 12px; transition: border-color .15s ease, background .15s ease; }
+  nav.links a.pill:hover { border-color: var(--faint); background: var(--panel); }
+  @media (max-width: 640px) { nav.links a:not(.pill) { display: none; } }
+
+  .hero { padding: 48px 0 8px; text-align: center; }
+  .hero h1 { font-size: clamp(34px, 6vw, 58px); line-height: 1.06; margin: 0 0 16px; letter-spacing: -0.03em; font-weight: 700; }
+  .hero h1 span { color: var(--accent-hover); }
+  .hero p.lead { font-size: clamp(17px, 2.2vw, 20px); color: var(--muted); max-width: 680px; margin: 0 auto 26px; }
+  .cta { display: flex; gap: 10px; justify-content: center; flex-wrap: wrap; }
+  .btn { display: inline-flex; align-items: center; gap: 10px; padding: 11px 18px; border-radius: 9px; font-weight: 600; font-size: 15px; border: 1px solid transparent; transition: background .15s ease, border-color .15s ease, transform .15s ease; }
+  .btn:hover { text-decoration: none; }
+  .btn:active { transform: translateY(1px); }
+  .btn.primary { background: var(--accent); color: #fff; }
+  .btn.primary:hover { background: var(--accent-hover); }
+  .btn.ghost { border-color: var(--line); color: var(--text); }
+  .btn.ghost:hover { border-color: var(--faint); background: var(--panel); }
+  .btn svg { width: 18px; height: 18px; flex: none; }
+  .btn small { font-weight: 500; opacity: 0.8; }
+  .fine { color: var(--faint); font-size: 13px; margin-top: 14px; }
+  .fine a { color: var(--muted); }
+
+  .window { margin: 44px auto 0; max-width: 1100px; background: var(--panel); border: 1px solid var(--line); border-radius: 14px; overflow: hidden; box-shadow: 0 30px 80px rgba(0,0,0,.45); }
+  .window .bar { display: flex; gap: 7px; padding: 11px 14px; border-bottom: 1px solid var(--line); background: #18181b; }
+  .window .bar i { width: 11px; height: 11px; border-radius: 50%; background: #3a3a40; display: block; }
+  .window img { display: block; width: 100%; height: auto; }
+  .caption { color: var(--faint); font-size: 13px; text-align: center; margin-top: 12px; }
+
+  section { padding: 76px 0 8px; scroll-margin-top: 16px; }
+  h2 { font-size: clamp(26px, 3.6vw, 36px); letter-spacing: -0.02em; margin: 0 0 8px; font-weight: 700; }
+  h3 { font-size: 18px; margin: 0 0 6px; letter-spacing: -0.01em; }
+  .sub { color: var(--muted); margin: 0 0 26px; max-width: 720px; }
+
+  .steps3 { display: grid; gap: 18px; }
+  @media (min-width: 900px) { .steps3 { grid-template-columns: repeat(3, 1fr); } }
+  .card { background: var(--panel); border: 1px solid var(--line); border-radius: var(--radius); padding: 18px; min-width: 0; }
+  .card .shot { border-radius: 8px; overflow: hidden; border: 1px solid var(--line); margin-bottom: 14px; background: #000; }
+  .card .shot img { display: block; width: 100%; height: auto; }
+  .card p { color: var(--muted); margin: 0; font-size: 15px; }
+  .num { display: inline-grid; place-items: center; width: 22px; height: 22px; border-radius: 50%; border: 1px solid var(--line); color: var(--muted); font-size: 12px; font-weight: 700; margin-right: 8px; vertical-align: 2px; }
+
+  table { width: 100%; border-collapse: collapse; font-size: 15px; background: var(--panel); }
+  th, td { padding: 11px 14px; border-bottom: 1px solid var(--line); text-align: left; vertical-align: top; }
+  th { color: var(--faint); font-weight: 600; font-size: 12px; text-transform: uppercase; letter-spacing: 0.05em; }
+  tr:last-child td { border-bottom: 0; }
+  td small { color: var(--muted); display: block; margin-top: 2px; }
+  .table-box { border: 1px solid var(--line); border-radius: var(--radius); overflow: hidden; overflow-x: auto; }
+  .lvl { display: inline-flex; align-items: center; gap: 7px; font-size: 13px; font-weight: 600; white-space: nowrap; }
+  .lvl::before { content: ""; width: 8px; height: 8px; border-radius: 50%; background: var(--c); }
+  .lvl.w { --c: var(--amber); color: #e3b341; }
+  .lvl.n { --c: var(--sky); color: var(--sky); }
+  .lvl.g { --c: var(--green); color: var(--green); }
+
+  .grid { display: grid; gap: 14px; }
+  @media (min-width: 760px) { .grid { grid-template-columns: repeat(2, 1fr); } }
+  @media (min-width: 1000px) { .grid.four { grid-template-columns: repeat(4, 1fr); } }
+  .feature h3 { font-size: 16px; }
+  .feature p { color: var(--muted); font-size: 15px; margin: 0; }
+
+  .split { display: grid; gap: 22px; align-items: center; }
+  @media (min-width: 900px) { .split { grid-template-columns: 1.1fr 1fr; } }
+  .split .shot { border-radius: 12px; overflow: hidden; border: 1px solid var(--line); background: var(--panel); }
+  .split .shot img { display: block; width: 100%; height: auto; }
+  ul.ticks { list-style: none; padding: 0; margin: 0; display: grid; gap: 10px; }
+  ul.ticks li { padding-left: 26px; position: relative; color: var(--muted); }
+  ul.ticks li b { color: var(--text); font-weight: 600; }
+  ul.ticks li::before { content: ""; position: absolute; left: 2px; top: 8px; width: 12px; height: 7px; border-left: 2px solid var(--green); border-bottom: 2px solid var(--green); transform: rotate(-45deg); }
+
+  .installs { display: grid; gap: 16px; }
+  @media (min-width: 900px) { .installs { grid-template-columns: repeat(3, 1fr); } }
+  .install { background: var(--panel); border: 1px solid var(--line); border-radius: var(--radius); padding: 20px; display: flex; flex-direction: column; gap: 12px; transition: border-color .15s ease; }
+  .install.match { border-color: var(--accent); }
+  .install .need { color: var(--muted); font-size: 14px; margin: 0; }
+  .install ol { margin: 0; padding-left: 20px; color: var(--muted); font-size: 14px; display: grid; gap: 6px; }
+  .install .btn { justify-content: center; margin-top: auto; }
+  .tag { display: inline-block; font-size: 11px; font-weight: 700; letter-spacing: 0.04em; text-transform: uppercase; color: #fff; background: var(--accent); border-radius: 999px; padding: 2px 8px; margin-left: 8px; vertical-align: 2px; visibility: hidden; }
+  .install.match .tag { visibility: visible; }
+
+  .faq { display: grid; gap: 10px; }
+  .faq details { background: var(--panel); border: 1px solid var(--line); border-radius: var(--radius); padding: 14px 18px; }
+  .faq summary { cursor: pointer; font-weight: 600; font-size: 16px; list-style: none; display: flex; justify-content: space-between; gap: 12px; }
+  .faq summary::-webkit-details-marker { display: none; }
+  .faq summary::after { content: "+"; color: var(--faint); font-weight: 400; font-size: 20px; line-height: 1; transition: transform .2s ease; }
+  .faq details[open] summary::after { transform: rotate(45deg); }
+  .faq p { color: var(--muted); margin: 10px 0 0; }
+
+  .author { display: flex; gap: 16px; align-items: center; background: var(--panel); border: 1px solid var(--line); border-radius: var(--radius); padding: 18px 20px; }
+  .author .avatar { width: 48px; height: 48px; border-radius: 50%; background: var(--panel-2); border: 1px solid var(--line); display: grid; place-items: center; font-weight: 700; color: var(--accent-hover); flex: none; }
+  .author p { margin: 0; color: var(--muted); }
+  .author b { color: var(--text); }
+
+  footer { margin-top: 80px; padding: 28px 0 44px; border-top: 1px solid var(--line); color: var(--faint); font-size: 14px; }
+  footer p { margin: 6px 0; }
+  footer .credit { color: var(--text); font-weight: 600; }
+
+  /* Gentle reveal on scroll; skipped for people who prefer less motion */
+  .reveal { opacity: 0; transform: translateY(14px); transition: opacity .6s ease, transform .6s ease; }
+  .reveal.in { opacity: 1; transform: none; }
+  @media (prefers-reduced-motion: reduce) {
+    html { scroll-behavior: auto; }
+    .reveal { opacity: 1; transform: none; transition: none; }
+    .btn, .install, nav.links a.pill { transition: none; }
+  }
+</style>
+</head>
+<body>
+<div class="wrap">
+
+<header class="top">
+  <a class="brand" href="#" aria-label="CrispClip home">
+    <img src="icon-192.png" alt="" width="30" height="30">
+    <span>CrispClip <small>By FastAli</small></span>
+  </a>
+  <nav class="links" aria-label="Main">
+    <a href="#how">How it works</a>
+    <a href="#checks">What it checks</a>
+    <a href="#faq">FAQ</a>
+    <a class="pill" href="#download">Download</a>
+  </nav>
+</header>
+
+<main>
+<div class="hero">
+  <h1>Gameplay that stays <span>sharp</span><br>after you upload it.</h1>
+  <p class="lead">CrispClip checks your clip, fixes stutter, and exports a 1080p video at up to 60 fps that keeps its quality on TikTok. For Mac and Windows.</p>
+  <div class="cta">
+    <a class="btn primary" id="primary-download" href="#download">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3v12"/><path d="m7 10 5 5 5-5"/><path d="M5 21h14"/></svg>
+      <span id="primary-label">Download CrispClip</span>
+    </a>
+    <a class="btn ghost" href="#how">See how it works</a>
+  </div>
+  <p class="fine" id="other-platforms">Version 1.0.0 · Windows 10/11 and macOS 11 or later · <a href="#download">All downloads</a></p>
+</div>
+
+<figure class="window reveal" style="margin-bottom:0">
+  <div class="bar" aria-hidden="true"><i></i><i></i><i></i></div>
+  <img src="images/review.png" width="1240" height="820" alt="CrispClip analyzing a 1080p 60 fps video: source details on the left, Max Quality output settings on the right, and a list of findings.">
+</figure>
+<p class="caption">The source panel shows what your video really is. The analysis explains anything that would lower quality after upload.</p>
+
+<section id="how">
+  <h2>How it works</h2>
+  <p class="sub">Three steps. No settings to learn: CrispClip picks the frame rate, size and bitrate from your video.</p>
+  <div class="steps3">
+    <article class="card reveal">
+      <div class="shot"><img src="images/open.png" width="1240" height="820" alt="CrispClip start screen with a drop area for a video file." loading="lazy"></div>
+      <h3><span class="num">1</span>Open your clip</h3>
+      <p>Drop a video in, or press <kbd>Ctrl</kbd>/<kbd>⌘</kbd>+<kbd>O</kbd>. MP4, MOV, MKV, WebM and other common formats work.</p>
+    </article>
+    <article class="card reveal">
+      <div class="shot"><img src="images/exporting.png" width="1240" height="820" alt="CrispClip exporting a video, at 57 percent, with each step listed." loading="lazy"></div>
+      <h3><span class="num">2</span>Export</h3>
+      <p>Two-pass H.264 at 20 Mbps, a steady frame rate, and the HD upload patch. Saved as <code>output.mp4</code>, then <code>output1.mp4</code>, and so on.</p>
+    </article>
+    <article class="card reveal">
+      <div class="shot"><img src="images/complete.png" width="1240" height="820" alt="CrispClip export complete, with source and output compared and seven verification checks passed." loading="lazy"></div>
+      <h3><span class="num">3</span>Upload</h3>
+      <p>Every export is verified. Then upload the file from your computer in TikTok Studio, exactly as it is.</p>
+    </article>
+  </div>
+</section>
+
+<section id="checks">
+  <h2>What it checks</h2>
+  <p class="sub">Most quality loss starts before upload. CrispClip reads your file and tells you what will hold it back, and how to avoid it next time.</p>
+  <div class="table-box reveal">
+    <table>
+      <thead><tr><th>Check</th><th>Level</th><th>What CrispClip does</th></tr></thead>
+      <tbody>
+        <tr><td><b>Uneven frame timing</b><small>Dropped or late frames from screen recording</small></td><td><span class="lvl w">Warning</span></td><td>Converts to a steady 60 or 30 fps, so motion doesn't look laggy.</td></tr>
+        <tr><td><b>Low resolution</b><small>Below 1080p</small></td><td><span class="lvl w">Warning</span></td><td>Keeps the size. Stretching a video up adds file size, not detail.</td></tr>
+        <tr><td><b>Low source bitrate</b><small>Already squeezed by an app</small></td><td><span class="lvl w">Warning</span></td><td>Explains that blocks are baked in and how to export cleaner.</td></tr>
+        <tr><td><b>HDR video</b><small>iPhone and iPad HDR recordings</small></td><td><span class="lvl w">Warning</span></td><td>Converts to normal colors so the video doesn't look washed out.</td></tr>
+        <tr><td><b>Interlaced video</b></td><td><span class="lvl w">Warning</span></td><td>Removes comb lines in motion.</td></tr>
+        <tr><td><b>Re-encoded by an editor</b><small>CapCut or the TikTok editor</small></td><td><span class="lvl n">Note</span></td><td>Suggests exporting at the highest quality the editor offers.</td></tr>
+        <tr><td><b>Softer than true 1080p</b><small>Upscaled or over-sharpened</small></td><td><span class="lvl n">Note</span></td><td>Measures real detail and tells you when it's missing.</td></tr>
+        <tr><td><b>Under 50 fps</b></td><td><span class="lvl n">Note</span></td><td>Exports 30 fps. It never fakes 60 fps by repeating frames.</td></tr>
+        <tr><td><b>No sound or mono sound</b></td><td><span class="lvl n">Note</span></td><td>Adds a silent track or converts to stereo.</td></tr>
+        <tr><td><b>Healthy source</b><small>1080p, steady, enough bitrate</small></td><td><span class="lvl g">Passed</span></td><td>Shows what's already right.</td></tr>
+      </tbody>
+    </table>
+  </div>
+</section>
+
+<section id="everyone">
+  <h2>Built for everyone</h2>
+  <p class="sub">Nothing extra to install, and it works the way desktop apps should.</p>
+  <div class="grid four">
+    <div class="card feature reveal"><h3>Mac and Windows</h3><p>Windows 10/11, Macs with Apple chips and Intel Macs. FFmpeg is built in.</p></div>
+    <div class="card feature reveal"><h3>Uses what's there</h3><p>If FFmpeg is already installed, CrispClip can use it. It never downloads or reinstalls tools.</p></div>
+    <div class="card feature reveal"><h3>Keyboard friendly</h3><p><kbd>Ctrl</kbd>/<kbd>⌘</kbd>+<kbd>O</kbd> open, <kbd>Ctrl</kbd>/<kbd>⌘</kbd>+<kbd>Enter</kbd> export, <kbd>Esc</kbd> cancel. Labels for screen readers.</p></div>
+    <div class="card feature reveal"><h3>Updates itself</h3><p>Checks once a day. Downloads are verified before they open. You can turn it off.</p></div>
+  </div>
+  <div class="split" style="margin-top:28px">
+    <div class="shot reveal"><img src="images/update.png" width="520" height="371" alt="CrispClip update window showing a new version with release notes and a Download and Install button." loading="lazy"></div>
+    <ul class="ticks reveal">
+      <li><b>Verified exports.</b> Every file is checked: resolution, steady frame rate, same frame count, and a picture that's bit-for-bit untouched by the patch.</li>
+      <li><b>Never overwrites.</b> New files count up: <code>output.mp4</code>, <code>output1.mp4</code>, <code>output2.mp4</code>.</li>
+      <li><b>Optional normal copy</b> for Instagram, YouTube or editing.</li>
+      <li><b>Private.</b> Your videos never leave your computer. The only network request is the daily update check.</li>
+    </ul>
+  </div>
+</section>
+
+<section id="download">
+  <h2>Download</h2>
+  <p class="sub">Pick your computer. The download for the computer you're on is highlighted.</p>
+  <div class="installs">
+    <div class="install" id="dl-win">
+      <h3>Windows<span class="tag">Your computer</span></h3>
+      <p class="need">Windows 10 or 11, 64-bit</p>
+      <ol>
+        <li>Run <code>CrispClip-Windows-Setup.exe</code>.</li>
+        <li>If "Windows protected your PC" appears, click <b>More info</b>, then <b>Run anyway</b>.</li>
+        <li>Open CrispClip from the Start menu.</li>
+      </ol>
+      <a class="btn primary" href="https://github.com/SyedAliAsghar-512/crispclip/releases/latest/download/CrispClip-Windows-Setup.exe">Download for Windows</a>
+      <a class="fine" style="margin:0;text-align:center" href="https://github.com/SyedAliAsghar-512/crispclip/releases/latest/download/CrispClip-Windows-Portable.zip">Portable ZIP (no install)</a>
+    </div>
+    <div class="install" id="dl-mac-arm">
+      <h3>Mac with Apple chip<span class="tag">Your computer</span></h3>
+      <p class="need">M1 or newer, macOS 11 or later</p>
+      <ol>
+        <li>Open the disk image and drag CrispClip into <b>Applications</b>.</li>
+        <li>If macOS blocks the first launch, open <b>System Settings → Privacy &amp; Security</b> and click <b>Open Anyway</b>.</li>
+      </ol>
+      <a class="btn primary" href="https://github.com/SyedAliAsghar-512/crispclip/releases/latest/download/CrispClip-macOS-Apple-Silicon.dmg">Download for Apple chip</a>
+    </div>
+    <div class="install" id="dl-mac-intel">
+      <h3>Mac with Intel chip<span class="tag">Your computer</span></h3>
+      <p class="need">Intel Mac, macOS 11 or later</p>
+      <ol>
+        <li>Open the disk image and drag CrispClip into <b>Applications</b>.</li>
+        <li>If macOS blocks the first launch, open <b>System Settings → Privacy &amp; Security</b> and click <b>Open Anyway</b>.</li>
+      </ol>
+      <a class="btn primary" href="https://github.com/SyedAliAsghar-512/crispclip/releases/latest/download/CrispClip-macOS-Intel.dmg">Download for Intel</a>
+    </div>
+  </div>
+  <p class="fine">Not sure which Mac you have? Apple menu → <b>About This Mac</b>: "Chip: Apple M…" means Apple chip, "Processor: Intel" means Intel. All versions and release notes are on the <a href="https://github.com/SyedAliAsghar-512/crispclip/releases">releases page</a>.</p>
+</section>
+
+<section id="faq">
+  <h2>Questions</h2>
+  <div class="faq">
+    <details><summary>Why does my TikTok video lose quality?</summary><p>TikTok re-compresses every upload. Fast gameplay suffers most: fine detail smears and motion looks choppy. CrispClip prepares a clean, steady 1080p file and applies an HD upload patch so TikTok plays the file you uploaded.</p></details>
+    <details><summary>How should I upload the file?</summary><p>From a computer, in TikTok Studio in your web browser. Upload the file exactly as CrispClip saved it: don't re-save it in another editor, and don't add TikTok sounds, trims or filters. The phone app compresses videos again before upload.</p></details>
+    <details><summary>Does it work for 30 fps videos?</summary><p>Yes. 30 fps videos are exported at 30 fps and 12 Mbps. CrispClip only exports 60 fps when the recording really has about 60 frames per second.</p></details>
+    <details><summary>Why does Windows or macOS warn me when I open it?</summary><p>The apps aren't signed with paid Apple or Microsoft developer certificates yet, so the system asks you to confirm. The steps above show how to open it.</p></details>
+    <details><summary>Is the HD upload patch allowed by TikTok?</summary><p>The patch changes the file so TikTok skips its own compression. TikTok's terms may not allow this, and TikTok can change how uploads work at any time, so the result can change too. Use it at your own risk.</p></details>
+    <details><summary>Is CrispClip made by TikTok?</summary><p>No. CrispClip is an independent app by Syed Ali Asghar and isn't affiliated with or endorsed by TikTok.</p></details>
+  </div>
+</section>
+
+<section id="about" style="padding-top:56px">
+  <div class="author reveal">
+    <div class="avatar" aria-hidden="true">SA</div>
+    <p><b>Software developed by Syed Ali Asghar</b> (FastAli). CrispClip started from testing why gameplay uploads looked worse on TikTok than on the phone, and turning what worked into one button.</p>
+  </div>
+</section>
+</main>
+
+<footer>
+  <p class="credit">CrispClip By FastAli · Software developed by Syed Ali Asghar</p>
+  <p>Uses FFmpeg (GPL), tiktok-lossless-upload (MIT) and Qt for Python (LGPL). Not affiliated with TikTok.</p>
+  <p>© 2026 Syed Ali Asghar · <a href="https://github.com/SyedAliAsghar-512/crispclip/releases">Releases</a> · <a href="llms.txt">llms.txt</a></p>
+</footer>
+</div>
+
+<script>
+  // Highlight the download for this computer and point the main button at it.
+  (function () {
+    var ua = navigator.userAgent || "";
+    var platform = (navigator.userAgentData && navigator.userAgentData.platform) || navigator.platform || "";
+    var isWin = /Win/i.test(platform) || /Windows/i.test(ua);
+    var isMac = /Mac/i.test(platform) || /Macintosh/i.test(ua);
+    var id = null, label = null;
+    if (isWin) { id = "dl-win"; label = "Download for Windows"; }
+    else if (isMac) {
+      var arm = true;  // Apple-chip Macs are the default; detect Intel graphics when the browser exposes it
+      try {
+        var gl = document.createElement("canvas").getContext("webgl");
+        var dbg = gl && gl.getExtension("WEBGL_debug_renderer_info");
+        var gpu = dbg ? gl.getParameter(dbg.UNMASKED_RENDERER_WEBGL) : "";
+        if (/Intel|AMD|Radeon|NVIDIA/i.test(gpu)) arm = false;
+      } catch (e) {}
+      id = arm ? "dl-mac-arm" : "dl-mac-intel";
+      label = arm ? "Download for Mac (Apple chip)" : "Download for Mac (Intel)";
+    }
+    if (id) {
+      var card = document.getElementById(id);
+      card.classList.add("match");
+      var link = card.querySelector("a.btn");
+      var primary = document.getElementById("primary-download");
+      primary.href = link.href;
+      document.getElementById("primary-label").textContent = label;
+    }
+  })();
+
+  // Reveal sections as they scroll into view.
+  (function () {
+    var items = document.querySelectorAll(".reveal");
+    if (!("IntersectionObserver" in window)) { items.forEach(function (el) { el.classList.add("in"); }); return; }
+    var io = new IntersectionObserver(function (entries) {
+      entries.forEach(function (e) { if (e.isIntersecting) { e.target.classList.add("in"); io.unobserve(e.target); } });
+    }, { rootMargin: "0px 0px -8% 0px" });
+    items.forEach(function (el) { io.observe(el); });
+  })();
+</script>
+</body>
+</html>

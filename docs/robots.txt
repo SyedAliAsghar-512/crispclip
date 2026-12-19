@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://syedaliasghar-512.github.io/crispclip/sitemap.xml
