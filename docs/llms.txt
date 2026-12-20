@@ -5,7 +5,7 @@
 - Website: https://syedaliasghar-512.github.io/crispclip/
 - Downloads: https://github.com/SyedAliAsghar-512/crispclip/releases/latest
 - Platforms: Windows 10/11 (64-bit), macOS 11+ (Apple chip and Intel)
-- Version: 1.1.4
+- Version: 1.1.5
 - DLSS check: shows the graphics card and DLSS 5 support. On Windows RTX PCs it can open clips in Veyra (free, third-party) and load the export back automatically.
 - Pricing: 3 free exports; Monthly Rs 1,000 (30 days); Lifetime Rs 10,000. Pay by bank transfer in the app; the key is emailed and works offline on one computer.
 
